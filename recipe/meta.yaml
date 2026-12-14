@@ -1,5 +1,5 @@
 {% set name = "ncdata" %}
-{% set version = "0.4.0" %}
+{% set version = "0.4.1" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: de83c69dd78dce75fb1825bbbcdc9b9b1e274af10d5c089fcbc1e9adfc27e09b
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 2c48f8dcb340774e272855b943eea2d120511dc0b5ffb2fbc805a7c19f8df43c
 
 build:
   number: 0
